@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-20260305101216ZPJLHU">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>4. Funciones definidas a trozos | Análisis I</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 1º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas I">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<script src="../idevices/form/form.js"></script><link rel="stylesheet" href="../idevices/form/form.css">
+<script src="../idevices/complete/complete.js"></script><link rel="stylesheet" href="../idevices/complete/complete.css">
+<script src="../libs/jquery-ui/jquery-ui.min.js"> </script>
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#20260305101216ZPJLHU" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Análisis I: Funciones polinómicas y racionales sencillas. Funciones definidas a trozos.</a>
+</li>
+<li> <a href="../html/1-introduccion.html" class="no-ch">1. Introducción</a>
+</li>
+<li> <a href="../html/2-funciones-polinomicas.html" class="no-ch">2. Funciones polinómicas</a>
+</li>
+<li> <a href="../html/3-funciones-racionales.html" class="no-ch">3. Funciones racionales</a>
+</li>
+<li class="active"> <a href="../html/4-funciones-definidas-a-trozos.html" class="active no-ch">4. Funciones definidas a trozos</a>
+</li>
+<li> <a href="../html/5-funciones-valor-absoluto-y-raiz.html" class="no-ch">5. Funciones valor absoluto y raíz</a>
+</li>
+<li> <a href="../html/resumen.html" class="no-ch">Resumen</a>
+</li>
+</ul>
+</nav><main id="20260305101216ZPJLHU" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Análisis I</p>
+<p class="package-subtitle">Funciones polinómicas y racionales sencillas. Funciones definidas a trozos</p></div>
+<div class="page-header"><h1 class="page-title">4. Funciones definidas a trozos</h1></div>
+</header><div id="page-content-20260305101216ZPJLHU" class="page-content">
+<article id="20260305101216VUKPAB" class="box no-header sin-titulo">
+<header class="box-head no-icon">
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mm93klg4-jsjmbwd8f" class="idevice_node text sin-titulo" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mm93klg4-jsjmbwd8f&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p style="text-align: justify;">Algunas funciones son caprichosas y pueden sufrir mutaciones de un instante a otro. Ya hemos visto que la función que determina la altura de la manzana que cae de un árbol es una función cuadrática. Pero si lo que dejamos caer es una pelota, ésta irá rebotando y alcanzando diferentes alturas dependiendo del tiempo que haya pasado.</p>
+<p style="text-align: justify;">En las dos imágenes siguientes tienes un ejemplo de la altura que puede alcanzar un balón de baloncesto que rebota sucesivas veces. Como puedes ver en el gráfico de la derecha, en realidad se trata de trozos de parábola, es decir, <b>trozos </b>de funciones cuadráticas.</p>
+<table align="center" border="1" cellpadding="15">
+<tbody>
+<tr>
+<td><img src="../content/resources/idevice-mm93klg4-jsjmbwd8f/trozos.png" height="227" width="343"></td>
+<td><img src="../content/resources/idevice-mm93klg4-jsjmbwd8f/trozos2.png" height="227" width="343"></td>
+</tr>
+</tbody>
+</table>
+<p>El trozo en el que nos encontremos depende de los valores de la x. Esta función podríamos expresarla de la siguiente forma:</p>
+<p>\[f(x) = \begin{cases}<br>-x^2 + 4 & \text{si } x \in [0,2] \\<br>-x^2 + 7x - 10 & \text{si } x \in (2,5] \\<br>-x^2 + 12x - 35 & \text{si } x \in (5,7] \\<br>-x^2 + 15x - 56 & \text{si } x \in (7,8]<br>\end{cases}\]</p>
+<div style="text-align: center;"><br></div>
+<p>Para calcular el valor de la función en \(x=4\), tendremos que irnos al segundo intervalo \((2,5]\) y sustituir en ese trozo: \(f(4)=-16+28-10=2\).</p>
+<p>Además, recuerda que el signo \(\in \) significa "<b>pertenece</b>". Por ejemplo, \(x \in&nbsp;[0, 2]\) quiere decir que \(x\) está en el intervalo \([0, 2]\).</p><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article><article id="20260305101216WRXZKX" class="box caja-morada boton-morado">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_formulario.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Selecciona.</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1772623941707-k5dckxwt6" class="idevice_node form caja-morada boton-morado" data-idevice-path="../idevices/form/" data-idevice-type="form" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1772623941707-k5dckxwt6&quot;,&quot;evaluation&quot;:false,&quot;evaluationID&quot;:&quot;2fbc291a-8d5d-4c9a-8e7f-493eec64d687&quot;,&quot;repeatActivity&quot;:true,&quot;isScorm&quot;:0,&quot;textButtonScorm&quot;:&quot;Guardar la puntuación&quot;,&quot;weighted&quot;:100,&quot;msgs&quot;:{&quot;msgScoreScorm&quot;:&quot;La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.&quot;,&quot;msgYouScore&quot;:&quot;Tu puntuación es&quot;,&quot;msgScore&quot;:&quot;Puntuación&quot;,&quot;msgWeight&quot;:&quot;Peso&quot;,&quot;msgYouLastScore&quot;:&quot;La última puntuación guardada es&quot;,&quot;msgOnlySaveScore&quot;:&quot;¡Solo puede guardar la puntuación una vez!&quot;,&quot;msgOnlySave&quot;:&quot;Solo puede guardar una vez&quot;,&quot;msgOnlySaveAuto&quot;:&quot;Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.&quot;,&quot;msgSaveAuto&quot;:&quot;Su puntuación se guardará automáticamente después de cada pregunta.&quot;,&quot;msgSeveralScore&quot;:&quot;Puede guardar la puntuación tantas veces como quiera&quot;,&quot;msgPlaySeveralTimes&quot;:&quot;Puede realizar esta actividad cuantas veces quiera&quot;,&quot;msgActityComply&quot;:&quot;Ya ha realizado esta actividad.&quot;,&quot;msgUncompletedActivity&quot;:&quot;Actividad no completada&quot;,&quot;msgSuccessfulActivity&quot;:&quot;Actividad superada. Puntuación: %s&quot;,&quot;msgUnsuccessfulActivity&quot;:&quot;Actividad no superada. Puntuación: %s&quot;,&quot;msgTypeGame&quot;:&quot;Formulario&quot;,&quot;msgStartGame&quot;:&quot;Pulse aquí para empezar&quot;,&quot;msgTime&quot;:&quot;Tiempo por pregunta&quot;,&quot;msgSaveScore&quot;:&quot;Guardar la puntuación&quot;,&quot;msgResult&quot;:&quot;Resultado&quot;,&quot;msgCheck&quot;:&quot;Comprobar&quot;,&quot;msgReset&quot;:&quot;Reiniciar&quot;,&quot;msgShowAnswers&quot;:&quot;Mostrar respuestas&quot;,&quot;msgTestResultPass&quot;:&quot;¡Felicidades! Has pasado la prueba&quot;,&quot;msgTestResultNotPass&quot;:&quot;Lo siento. Has fallado la prueba&quot;,&quot;msgTrueFalseHelp&quot;:&quot;Di si la afirmación es verdadera o falsa&quot;,&quot;msgDropdownHelp&quot;:&quot;Elige la respuesta correcta entre las opciones propuestas&quot;,&quot;msgFillHelp&quot;:&quot;Rellena los espacios en blanco con la palabra apropiada&quot;,&quot;msgSingleSelectionHelp&quot;:&quot;Opción múltiple con solo una respuesta correcta&quot;,&quot;msgMultipleSelectionHelp&quot;:&quot;Opción múltiple con varias respuestas correctas&quot;,&quot;msgPlayStart&quot;:&quot;Pulse aquí para empezar&quot;,&quot;msgTrue&quot;:&quot;Verdadero&quot;,&quot;msgFalse&quot;:&quot;Falso&quot;,&quot;msgNext&quot;:&quot;Siguiente&quot;,&quot;msgPrevious&quot;:&quot;Anterior&quot;,&quot;msgSuggestion&quot;:&quot;Pista&quot;},&quot;id&quot;:&quot;idevice-1772623941707-k5dckxwt6&quot;,&quot;questionsRandom&quot;:false,&quot;percentageQuestions&quot;:&quot;100&quot;,&quot;time&quot;:&quot;0&quot;,&quot;eXeFormInstructions&quot;:&quot;&lt;p&gt;&lt;span&gt;Lola, a las siete de la mañana, cuando se despierta, saca del congelador la comida que calentará al mediodía cuando vuelva de trabajar. En la gráfica se puede ver cómo va cambiando la temperatura del alimento desde medianoche hasta las tres de la tarde, que es cuando llega Lola del trabajo.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;img src=\&quot;../content/resources/idevice-1772623941707-k5dckxwt6/lola.png\&quot; height=\&quot;235\&quot; width=\&quot;473\&quot; style=\&quot;display: block; margin-left: auto; margin-right: auto;\&quot; /&gt;&lt;/p&gt;&quot;,&quot;questionsData&quot;:[{&quot;id&quot;:&quot;1772626621600-PDQ19&quot;,&quot;activityType&quot;:&quot;selection&quot;,&quot;baseText&quot;:&quot;&lt;p&gt;Indica cuál de estas tres funciones definidas a trozos tiene como gráfica la anterior:&lt;/p&gt;&quot;,&quot;feedbackRight&quot;:&quot;&quot;,&quot;feedbackWrong&quot;:&quot;&quot;,&quot;suggestion&quot;:&quot;La opción a) no puede ser porque la temperatura entre las 0 y 7 horas no es -10º.  La opción b) no es porque mantiene los -20º hasta las 8 de la mañana.&quot;,&quot;wrongAnswersValue&quot;:&quot;&quot;,&quot;selectionType&quot;:&quot;single&quot;,&quot;answers&quot;:[{&quot;0&quot;:false,&quot;1&quot;:&quot;a) \\(f(x) = \\begin{cases}\n-10 &amp; \\text{si } 0 \\leq x &lt; 7 \\\\ \n10x - 90 &amp; \\text{si } 7 \\leq x &lt; 10 \\\\ \n10 &amp; \\text{si } 10 \\leq x \\leq 15 \n\\end{cases}\\)&quot;},{&quot;0&quot;:false,&quot;1&quot;:&quot;b) \\(f(x) = \\begin{cases} \n-20 &amp; \\text{si } 0 \\leq x &lt; 8 \\\\ \n10x - 90 &amp; \\text{si } 8 \\leq x &lt; 10 \\\\ \n10 &amp; \\text{si } 10 \\leq x \\leq 15 \n\\end{cases}\\)&quot;},{&quot;0&quot;:true,&quot;1&quot;:&quot;c) \\(f(x) = \\begin{cases} \n-20 &amp; \\text{si } 0 \\leq x &lt; 7 \\\\ \n10x - 90 &amp; \\text{si } 7 \\leq x &lt; 10 \\\\ \n10 &amp; \\text{si } 10 \\leq x \\leq 15 \n\\end{cases}\\)&quot;}],&quot;answer&quot;:&quot;1&quot;,&quot;capitalization&quot;:false,&quot;strict&quot;:false,&quot;order&quot;:0,&quot;customScore&quot;:1,&quot;time&quot;:0}],&quot;passRate&quot;:5,&quot;addBtnAnswers&quot;:false,&quot;eXeIdeviceTextAfter&quot;:&quot;&quot;,&quot;showSlider&quot;:false}" data-idevice-template="form.html">
+<div class="exe-form-container"><div class="game-evaluation-ids js-hidden" data-id="idevice-1772623941707-k5dckxwt6" data-evaluationb="false" data-evaluationid="2fbc291a-8d5d-4c9a-8e7f-493eec64d687"></div>
+            <div id="frmMainContainer-idevice-1772623941707-k5dckxwt6" class="form-IDevice" data-id="idevice-1772623941707-k5dckxwt6">
+                <div class="form-Data js-hidden">{}</div>
+                <div class="form-instructions"><p><span>Lola, a las siete de la mañana, cuando se despierta, saca del congelador la comida que calentará al mediodía cuando vuelva de trabajar. En la gráfica se puede ver cómo va cambiando la temperatura del alimento desde medianoche hasta las tres de la tarde, que es cuando llega Lola del trabajo.</span></p>
+<p><img src="../content/resources/idevice-1772623941707-k5dckxwt6/lola.png" height="235" width="473" style="display: block; margin-left: auto; margin-right: auto;" /></p></div>
+                <div class="FRMP-GameScoreBoard" style="display:none;">
+                    <div>
+                        <strong><span class="sr-av">Tiempo por pregunta:</span></strong>
+                        <span id="frmPTime-idevice-1772623941707-k5dckxwt6">00:00</span>
+                    </div>
+                </div>
+                <div class="FRMP-StartGame" id="frmStartGameDiv-idevice-1772623941707-k5dckxwt6" style="display:none;">
+                      <button  id="frmStartGame-idevice-1772623941707-k5dckxwt6" type="button" class="btn btn-primary">Pulse aquí para empezar</button>
+                </div>
+                <div class="form-body" id="frmBody-idevice-1772623941707-k5dckxwt6" style="display:block;">
+                    <div class="FRMP-Questions">
+                        <div id="form-questions-idevice-1772623941707-k5dckxwt6" > </div>
+                        <div id="frmCover-idevice-1772623941707-k5dckxwt6" class="FRMP-Cover"> </div>
+                    </div>
+                    <div id="resultsContainer-idevice-1772623941707-k5dckxwt6" class="form-results-container inline">
+                        <div id="form-score-idevice-1772623941707-k5dckxwt6" class="score-text">Puntuación.</div>
+                        <div id="form-result-test-idevice-1772623941707-k5dckxwt6" class="score-text phrase-score"></div>
+                    </div>
+                    <div class="form-buttons-container inline">
+                        <input id="form-button-check-idevice-1772623941707-k5dckxwt6" class="btn btn-primary" type="button" value="Comprobar"
+                            data-id="idevice-1772623941707-k5dckxwt6" data-pass-rate="" />
+                        <input id="form-button-reset-idevice-1772623941707-k5dckxwt6" type="button" value="Reiniciar"
+                            data-id="idevice-1772623941707-k5dckxwt6" class="btn btn-primary"  style="display:none" />
+                        
+
+                    </div>
+                </div>
+                <div class="Games-BottonContainer">
+                    <div class="Games-GetScore">
+                        <input id="frmPSendScore-idevice-1772623941707-k5dckxwt6" type="button" value="Guardar la puntuación" class="feedbackbutton Games-SendScore" style="display:none"/> <span class="Games-RepeatActivity"></span>
+                    </div>
+                </div>
+                <div class="form-instructions"></div>
+            </div>
+            <div class="questionsMedia" style="display:none"></div>
+            </div>
+</div>
+</div>
+</article><article id="20260305101216KYQPYV" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Función parte entera. Función mantisa.</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mm93klg4-wt4zowveo" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mm93klg4-wt4zowveo&quot;}">
+<div class="exe-text-template">
+    <p>Dos funciones muy especiales que están definidas por pequeños trozos de funciones lineales.</p>
+<table align="center" border="1" cellpadding="15" style="background-color: #d3fada; border-color: #007632;">
+<tbody>
+<tr>
+<td align="center" style="text-align: center;">
+<p><b><span style="color: #007632;">Función Parte Entera</span> o suelo</b></p>
+<p><b>\(f(x)=\textrm{E}(x)=\lfloor x \rfloor\)</b></p>
+</td>
+<td align="center" style="text-align: center;">
+<p><span style="color: #007632;"><b>Función Mantisa <span style="color: #000000;">o parte decimal</span></b></span></p>
+<p><b>\(g(x)=\textrm{Mant}(x)=x-\lfloor x \rfloor\)</b></p>
+</td>
+</tr>
+<tr>
+<td><img src="../content/resources/idevice-mm93klg4-wt4zowveo/parteentera.png" height="338" width="358" /></td>
+<td><img src="../content/resources/idevice-mm93klg4-wt4zowveo/mantisa.png" height="338" width="358" /></td>
+</tr>
+<tr>
+<td align="center">  La función parte entera nos da <strong>el número entero </strong><br /><strong>inmediatamente inferior</strong> a \(x\).</td>
+<td align="center">  La función mantisa o parte decimal se obtiene al <br /><strong>restarle a un número su parte entera</strong>.</td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+</div>
+</div>
+</div>
+</article><article id="20260305101216BXAQHH" class="box caja-morada boton-morado sin-copa">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_completa.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Completa</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1772630277633-f9godkw97" class="idevice_node complete caja-morada boton-morado sin-copa" data-idevice-path="../idevices/complete/" data-idevice-type="complete">
+<div class="completa-IDevice"><div class="game-evaluation-ids js-hidden" data-id="idevice-1772630277633-f9godkw97" data-evaluationb="false" data-evaluationid="2fbc291a-8d5d-4c9a-8e7f-493eec64d687"></div><div class="completa-feedback-game"></div><div class="completa-instructions"><p><span>Completa los espacios en blanco sobre la siguiente gráfica de una función a trozos:</span></p>
+<p><span><img src="../content/resources/idevice-1772630277633-f9godkw97/fatrozos.png" width="481" height="330" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></span></p></div><div class="completa-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FB%FC%E1%E6%E0%E7%F1%E6%FB%FD%FC%E1%B0%A8%B0%AE%E2%AC%AE%E1%E2%F3%FC%AC%D1%FD%FF%E2%FE%F7%E6%F3%B2%FE%FD%E1%B2%F7%E1%E2%F3%F1%FB%FD%E1%B2%F7%FC%B2%F0%FE%F3%FC%F1%FD%B2%E1%FD%F0%E0%F7%B2%FE%F3%B2%E1%FB%F5%E7%FB%F7%FC%E6%F7%B2%F5%E0s%F4%FB%F1%F3%B2%F6%F7%B2%E7%FC%F3%B2%F4%E7%FC%F1%FBa%FC%B2%F3%B2%E6%E0%FD%E8%FD%E1%A8%AE%BD%E1%E2%F3%FC%AC%AE%BD%E2%AC%CE%FC%AE%E2%AC%AE%E1%E2%F3%FC%AC%AE%FB%FF%F5%B2%E1%E0%F1%AF%CE%B0%F4%FB%FE%F7%E1%BD%E6%FF%E2%BD%A0%A2%A0%A4%BD%A2%A1%BD%A2%A6%BD%A0%A2%A0%A4%A2%A1%A2%A6%A3%A7%A3%A0%A1%A3%C4%C4%D4%C6%C5%C4%BD%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%A5%A0%A4%A1%A2%A0%A5%A5%A4%A1%A1%BF%F4%AB%F5%FD%F6%F9%E5%AB%A5%BD%F4%F3%E6%E0%FD%E8%FD%E1%BC%E2%FC%F5%CE%B0%B2%E5%FB%F6%E6%FA%AF%CE%B0%A6%AA%A3%CE%B0%B2%FA%F7%FB%F5%FA%E6%AF%CE%B0%A1%A1%A2%CE%B0%B2%F3%FE%E6%AF%CE%B0%CE%B0%B2%E1%E6%EB%FE%F7%AF%CE%B0%F6%FB%E1%E2%FE%F3%EB%A8%B2%F0%FE%FD%F1%F9%A9%B2%FF%F3%E0%F5%FB%FC%BF%FE%F7%F4%E6%A8%B2%F3%E7%E6%FD%A9%B2%FF%F3%E0%F5%FB%FC%BF%E0%FB%F5%FA%E6%A8%B2%F3%E7%E6%FD%A9%CE%B0%B2%BD%AC%AE%BD%E1%E2%F3%FC%AC%AE%BD%E2%AC%B0%BE%B0%E6%F7%EA%E6%C6%F7%EA%E6%B0%A8%B0%B7%A1%D1%E2%B7%A1%D7%F3%B7%A0%AB%B7%A0%A2%D7%FE%B7%A0%A2%F6%FD%FF%FB%FC%FB%FD%B7%A0%A2%F6%F7%B7%A0%A2%F7%E1%E6%F3%B7%A0%A2%F4%E7%FC%F1%FB%B7%D4%A1%FC%B7%A0%A2%F7%E1%B7%A0%A2%D6%FD%FF%B7%A7%D1%B7%A0%AA%B7%A0%AA%F4%B7%A0%AB%B7%A7%D1%B7%A0%AB%B7%A1%D6%B7%A7%D1%B7%A0%AA%B7%A7%D1%D0%FB%F5%F5%B7%A7%D0%B7%A7%D1%B7%A0%AB%D2%D2%A2%D2%D2%B7%A0%D1%D2%D2%A4%D2%D2%B7%A7%D1%B7%A0%AA%B7%A7%D1%D0%FB%F5%F5%B7%A7%D6%B7%A7%D1%B7%A0%AB%B7%A0%A2%EB%B7%A0%A2%E1%E7%B7%A0%A2%E0%F7%F1%FD%E0%E0%FB%F6%FD%B7%A0%A2%DB%FF%B7%A7%D1%B7%A0%AA%B7%A0%AA%F4%B7%A0%AB%B7%A7%D1%B7%A0%AB%B7%A1%D6%B7%A7%D1%B7%A0%AA%B7%A7%D1%D0%FB%F5%F5%B7%A7%D0%B7%A7%D1%B7%A0%AB%D2%D2%A2%D2%D2%B7%A0%D1%B7%A7%D1%B7%A0%AA%B7%A7%D1%F6%F4%E0%F3%F1%B7%A5%D0%A3%A5%B7%A5%D6%B7%A5%D0%A6%B7%A5%D6%B7%A7%D1%B7%A0%AB%B7%A7%D1%B7%A0%AA%B7%A7%D1%D0%FB%F5%F5%B7%A7%D6%B7%A7%D1%B7%A0%AB%BC%B7%A1%D1%BD%E2%B7%A1%D7%B7%A2%D3%B7%A1%D1%E2%B7%A1%D7%F0%B7%A0%AB%B7%A0%A2%DE%F3%B7%A0%A2%F5%E0%B7%D7%A3%F4%FB%F1%F3%B7%A0%A2%E2%F3%E1%F3%B7%A0%A2%E2%FD%E0%B7%A0%A2%FE%FD%E1%B7%A0%A2%E2%E7%FC%E6%FD%E1%B7%A0%A2%B7%A7%D1%B7%A0%AA%B7%A7%D1%D0%FB%F5%B7%A0%AA%B7%A7%D1%B7%A0%AB%D2%D2%A2%D2%D2%B7%A0%D1%B7%A7%D1%B7%A0%AA%A2%B7%A7%D1%B7%A0%AB%B7%A0%A2%B7%A7%D1%B7%A0%AA%B7%A7%D1%D0%FB%F5%B7%A0%AB%B7%A7%D1%B7%A0%AB%B7%A0%D1%B7%A0%A2%B7%D3%A2%B7%A7%D1%B7%A0%AA%B7%A7%D1%D0%FB%F5%B7%A0%AA%B7%A7%D1%B7%A0%AB%B7%A7%D1%B7%A0%AA%A0%B7%A7%D1%B7%A0%AB%B7%A0%D1%D2%D2%A0%D2%D2%B7%A7%D1%B7%A0%AA%B7%A7%D1%D0%FB%F5%B7%A0%AB%B7%A7%D1%B7%A0%AB%B7%A0%D1%B7%A0%A2%B7%D3%A2%B7%A7%D1%B7%A0%AA%B7%A7%D1%D0%FB%F5%B7%A0%AA%B7%A7%D1%B7%A0%AB%B7%A7%D1%B7%A0%AA%A7%B7%A7%D1%B7%A0%AB%B7%A0%D1%D2%D2%A6%D2%D2%B7%A7%D1%B7%A0%AA%B7%A7%D1%D0%FB%F5%B7%A0%AB%B7%A7%D1%B7%A0%AB%B7%A0%A2%EB%B7%A0%A2%B7%D3%A2%B7%A7%D1%B7%A0%AA%B7%A7%D1%D0%FB%F5%B7%A0%AA%B7%A7%D1%B7%A0%AB%B7%A7%D1%B7%A0%AA%A4%B7%A7%D1%B7%A0%AB%B7%A0%D1%D2%D2%A0%D2%D2%B7%A7%D1%B7%A0%AA%B7%A7%D1%D0%FB%F5%B7%A0%AB%B7%A7%D1%B7%A0%AB%BC%B7%A1%D1%BD%E2%B7%A1%D7%B7%A2%D3%B7%A1%D1%E2%B7%A1%D7%F1%B7%A0%AB%B7%A0%A2%D7%FE%B7%A0%A2%E2%E0%FB%FF%F7%E0%B7%A0%A2%E6%E0%FD%E8%FD%B7%A0%A2%F6%F7%B7%A0%A2%FE%F3%B7%A0%A2%F5%E0%B7%D7%A3%F4%FB%F1%F3%B7%A0%A2%F7%E1%B7%A0%A2%B7%A7%D1%B7%A0%AA%EB%B7%A1%D6%A0%EA%B7%A7%D1%B7%A0%AB%B7%A0%A2%E2%F3%E0%F3%B7%A0%A2%B7%A7%D1%B7%A0%AA%EA%B7%A0%A2%B7%A7%D1%FB%FC%B7%A0%A2%B7%A7%D1%B7%A0%AB%B7%A0%A2%B7%A7%D1%B7%A0%AA%B7%A7%D1%D0%FB%F5%F5%B7%A7%D0%B7%A7%D1%B7%A0%AB%D2%D2%A2%D2%D2%B7%A0%D1%D2%D2%A3%D2%D2%B7%A7%D1%B7%A0%AA%B7%A7%D1%D0%FB%F5%F5%B7%A7%D6%B7%A7%D1%B7%A0%AB%BC%B7%A1%D1%BD%E2%B7%A1%D7%B7%A2%D3%B7%A1%D1%E2%B7%A1%D7%F6%B7%A0%AB%B7%A0%A2%D7%FE%B7%A0%A2%E1%F7%F5%E7%FC%F6%FD%B7%A0%A2%E6%E0%FD%E8%FD%B7%A0%A2%F7%E1%B7%A0%A2%B7%A7%D1%B7%A0%AA%EB%B7%A1%D6%B7%A7%D1%B7%A0%AB%D2%D2%A0%D2%D2%B7%A0%D1%B7%A0%A2%E2%F3%E0%F3%B7%A0%A2%B7%A7%D1%B7%A0%AA%EA%B7%A0%A2%B7%A7%D1%FB%FC%B7%A7%D1%B7%A0%AB%B7%A0%A2%B7%D3%A2%B7%A7%D1%B7%A0%AA%B7%A7%D1%D0%FB%F5%F5%B7%A7%D0%B7%A7%D1%B7%A0%AB%D2%D2%A3%D2%D2%B7%A0%D1%D2%D2%A1%D2%D2%B7%A7%D1%B7%A0%AA%B7%A7%D1%D0%FB%F5%F5%B7%A7%D6%B7%A7%D1%B7%A0%AB%B7%A1%D1%BD%E2%B7%A1%D7%B7%A2%D3%B7%A1%D1%E2%B7%A1%D7%F7%B7%A0%AB%B7%A0%A2%D7%FE%B7%A0%A2%E6%F7%E0%F1%F7%E0%B7%A0%A2%E6%E0%FD%E8%FD%B7%A0%A2%F7%E1%B7%A0%A2%B7%A7%D1%B7%A0%AA%EB%B7%A1%D6%BF%EA%B7%A7%D7%A0%B9%AB%EA%BF%B7%A7%D1%B7%A0%AB%D2%D2%A3%A4%D2%D2%B7%A0%D1%B7%A0%A2%E2%F3%E0%F3%B7%A0%A2%B7%A7%D1%B7%A0%AA%EA%B7%A0%A2%B7%A7%D1%FB%FC%B7%A0%A2%B7%A7%D1%B7%A0%AB%B7%A0%A2%B7%D3%A2%B7%A7%D1%B7%A0%AA%B7%A7%D1%D0%FB%F5%F5%B7%A7%D0%B7%A7%D1%B7%A0%AB%D2%D2%A1%D2%D2%B7%A0%D1%B7%A0%A2%D2%D2%A4%D2%D2%B7%A7%D1%B7%A0%AA%B7%A7%D1%D0%FB%F5%F5%B7%A7%D6%B7%A7%D1%B7%A0%AB%B7%A1%D1%BD%E2%B7%A1%D7%B0%BE%B0%E1%FA%FD%E5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FB%E6%FB%FC%F7%E0%F3%E0%EB%B0%A8%E9%B0%E1%FA%FD%E5%D1%FE%E7%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FE%E7%F7%D5%F3%FF%F7%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%D1%FE%E7%F7%B0%A8%A6%A2%BE%B0%E1%FA%FD%E5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%BE%B0%FF%F7%E1%E1%F3%F5%F7%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%EF%BE%B0%F1%F3%E1%F7%C1%F7%FC%E1%FB%E6%FB%E4%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FB%E1%C1%F1%FD%E0%FF%B0%A8%A2%BE%B0%E6%F7%EA%E6%D0%E7%E6%E6%FD%FC%C1%F1%FD%E0%FF%B0%A8%B0%D5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%E0%F7%E2%F7%F3%E6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%E6%E0%E7%F7%BE%B0%E5%F7%FB%F5%FA%E6%F7%F6%B0%A8%A3%A2%A2%BE%B0%E6%F7%EA%E6%D4%F7%F7%F6%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%E6%F7%EA%E6%D3%F4%E6%F7%E0%B0%A8%B0%B0%BE%B0%F4%F7%F7%F6%D0%F3%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%D4%D0%B0%A8%A3%A2%A2%BE%B0%E4%F7%E0%E1%FB%FD%FC%B0%A8%A3%BE%B0%F7%E1%E6%E0%FB%F1%E6%D1%FA%F7%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E5%FD%E0%F6%E1%C1%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E6%FB%FF%F7%B0%A8%A2%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%E5%FD%E0%F6%E1%D7%E0%E0%FD%E0%E1%B0%A8%B0%B0%BE%B0%F3%E6%E6%F7%FF%E2%E1%DC%E7%FF%F0%F7%E0%B0%A8%A3%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%D7%E0%E0%FD%E0%B0%A8%A0%A2%BE%B0%E1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%E5%FD%E0%F6%E1%DE%FB%FF%FB%E6%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%DB%D6%B0%A8%B0%A0%F4%F0%F1%A0%AB%A3%F3%BF%AA%F6%A7%F6%BF%A6%F1%AB%F3%BF%AA%F7%A5%F4%BF%A6%AB%A1%F7%F7%F1%A4%A6%F6%A4%AA%A5%B0%BE%B0%FA%F3%E1%D0%F3%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E7%E0%FE%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%D0%F3%F1%F9%DB%FF%F3%F5%F7%B0%A8%B0%B0%BE%B0%F4%FD%FC%E6%D1%FD%FE%FD%E0%B0%A8%B0%B1%A2%A2%A2%A2%A2%A2%B0%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%A5%A0%A4%A1%A2%A0%A5%A5%A4%A1%A1%BF%F4%AB%F5%FD%F6%F9%E5%AB%A5%B0%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%C0%F7%E2%FE%EB%B0%A8%B0%C0%F7%E1%E2%FD%FC%F6%F7%E0%B0%BE%B0%FF%E1%F5%D7%FC%E6%F7%E0%D1%FD%F6%F7%B0%A8%B0%DB%FC%E6%E0%FD%F6%E7%E8%F1%F3%B2%F7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%D1%FD%F6%F7%B0%A8%B0%D7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B2%FC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%D5%F3%FF%F7%DD%E4%F7%E0%B0%A8%B03%D4%FB%FC%B2%F6%F7%B2%FE%F3%B2%E2%F3%E0%E6%FB%F6%F3%B3%B0%BE%B0%FF%E1%F5%D1%FE%E7%F7%B0%A8%B03%D5%F7%FC%FB%F3%FE%B3%B2%DE%F3%B2%E2%FB%E1%E6%F3%B2%F7%E1%A8%B0%BE%B0%FF%E1%F5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%D1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%E6%F3%E0%E6%B0%A8%B0%C2%E7%FE%E1%F7%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F8%E7%F5%F3%E0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%E1%B0%A8%B0%D7%E0%E0%FD%E0%F7%E1%B0%BE%B0%FF%E1%F5%DA%FB%E6%E1%B0%A8%B0%D3%F1%FB%F7%E0%E6%FD%E1%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C2%F7%E1%FD%B0%BE%B0%FF%E1%F5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%B0%DF%FB%FC%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%DF%F3%EA%FB%FF%FB%E8%F7%B0%A8%B0%DF%F3%EA%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%C6%FB%FF%F7%B0%A8%B0%DE%7F%FF%FB%E6%F7%B2%F6%F7%B2%E6%FB%F7%FF%E2%FD%B2%BA%FF%FF%A8%E1%E1%BB%B0%BE%B0%FF%E1%F5%DE%FB%E4%F7%B0%A8%B0%C4%FB%F6%F3%B0%BE%B0%FF%E1%F5%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C2%F3%FC%E6%F3%FE%FE%F3%B2%D1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%D7%EA%FB%E6%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C1%F3%FE%FB%E0%B2%F6%F7%FE%B2%FF%FD%F6%FD%B2%E2%F3%FC%E6%F3%FE%FE%F3%B2%F1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%DC%E7%FF%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B0%DCh%FF%F7%E0%FD%B2%F6%F7%B2%E2%E0%F7%F5%E7%FC%E6%F3%E1%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F7%E1%B0%A8%B03%D1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%D7%EA%F1%F7%FE%F7%FC%E6%F7%B3%B2%EE%B23%D5%F7%FC%FB%F3%FE%B3%B2%EE%B23%DF%E7%EB%B2%F0%FB%F7%FC%B3%B2%EE%B23%C2%F7%E0%F4%F7%F1%E6%FD%B3%B0%BE%B0%FF%E1%F5%D4%F3%FB%FE%E7%E0%F7%E1%B0%A8%B03%DC%FD%B2%F7%E0%F3%B2%F7%E1%FD%B3%B2%EE%B23%DB%FC%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DE%FD%B2%E1%F7%FC%E6%FB%FF%FD%E1%B3%B2%EE%B23%D7%E0%E0%FD%E0%B3%B0%BE%B0%FF%E1%F5%C6%E0%EB%D3%F5%F3%FB%FC%B0%A8%B0%DC%F7%F1%F7%E1%FB%E6%F3%E1%B2%F3%FE%B2%FF%F7%FC%FD%E1%B2%B7%E1%B7%B2%F6%F7%B2%E0%F7%E1%E2%E7%F7%E1%E6%F3%E1%B2%F1%FD%E0%E0%F7%F1%E6%F3%E1%B2%E2%F3%E0%F3%B2%FD%F0%E6%F7%FC%F7%E0%B2%FE%F3%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%BC%B2%DB%FC%E6%7B%FC%E6%F3%FE%FD%B2%F6%F7%B2%FC%E7%F7%E4%FD%BC%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%C1%F1%FD%E0%F7%B0%A8%B0%D3%FC%E6%F7%E1%B2%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F1%FD%FF%FB%F7%FC%F1%F7%B2%FE%F3%B2%E2%F3%E0%E6%FB%F6%F3%BC%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%C1%F1%FD%E0%FF%B0%A8%B0%DE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%FC%FD%B2%E1%F7%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E2%FD%E0%E3%E7%F7%B2%F7%E1%E6%F3%B2%E2s%F5%FB%FC%F3%B2%FC%FD%B2%F4%FD%E0%FF%F3%B2%E2%F3%E0%E6%F7%B2%B2%F6%F7%B2%E7%FC%B2%E2%F3%E3%E7%F7%E6%F7%B2%C1%D1%DD%C0%DF%BC%B0%BE%B0%FF%E1%F5%D3%FC%E1%E5%F7%E0%B0%A8%B0%C0%F7%E1%E2%FD%FC%F6%F7%E0%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%C1%F1%FD%E0%F7%B0%A8%B03%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E7%FC%F3%B2%E4%F7%E8%B3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%B0%A8%B0%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%A8%B0%DB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%CB%FD%E7%C1%F1%FD%E0%F7%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%D3%E7%E6%FA%FD%E0%B0%A8%B0%D3%E7%E6%FD%E0%7F%F3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B2%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F8%E7%F5%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%BC%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F3%E7%E6%FD%FFs%E6%FB%F1%F3%FF%F7%FC%E6%F7%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B0%BE%B0%FF%E1%F5%C1%F7%E4%F7%E0%F3%FE%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E6%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%F1%FD%FF%FD%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%CB%FD%E7%DE%F3%E1%E6%C1%F1%FD%E0%F7%B0%A8%B0%DE%F3%B2h%FE%E6%FB%FF%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F5%E7%F3%E0%F6%F3%F6%F3%B2%F7%E1%B0%BE%B0%FF%E1%F5%D3%F1%E6%FB%E6%EB%D1%FD%FF%E2%FE%EB%B0%A8%B0%CB%F3%B2%FA%F3%B2%E0%F7%F3%FE%FB%E8%F3%F6%FD%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%BC%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%F7%E4%F7%E0%F3%FE%C6%FB%FF%F7%E1%B0%A8%B0%C2%E7%F7%F6%F7%B2%E0%F7%F3%FE%FB%E8%F3%E0%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%B2%F1%E7%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%D1%FE%FD%E1%F7%B0%A8%B0%D1%F7%E0%E0%F3%E0%B0%BE%B0%FF%E1%F5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%B0%C1%FD%FE%E7%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C6%E0%EB%B0%A8%B03%C2%E0%E7%F7%F0%F3%B2%FD%E6%E0%F3%B2%E4%F7%E8%B3%B0%BE%B0%FF%E1%F5%D1%FA%F7%F1%F9%B0%A8%B0%D1%FD%FF%E2%E0%FD%F0%F3%E0%B0%BE%B0%FF%E1%F5%D7%FC%F6%C1%F1%FD%E0%F7%B0%A8%B0%DA%F3%E1%B2%E6%F7%FC%FB%F6%FD%B2%B7%E1%B2%F3%F1%FB%F7%E0%E6%FD%E1%B2%EB%B2%B7%F6%B2%F7%E0%E0%FD%E0%F7%E1%BC%B0%BE%B0%FF%E1%F5%D7%FC%F6%C6%FB%FF%F7%B0%A8%B0%D7%FE%B2%E6%FB%F7%FF%E2%FD%B2%FA%F3%B2%F4%FB%FC%F3%FE%FB%E8%F3%F6%FD%BC%B0%BE%B0%FF%E1%F5%D5%F3%FF%F7%D7%FC%F6%B0%A8%B0%DA%F3%E1%B2%F1%FD%FF%E2%FE%F7%E6%F3%F6%FD%B2%FE%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%B0%BE%B0%FF%E1%F5%C7%FC%F1%FD%FF%E2%FE%F7%E6%F7%F6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%F1%FD%FF%E2%FE%F7%E6%F3%F6%F3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C7%FC%E1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%FD%FF%E2%FE%F7%E6%F3%B0%EF%EF</div><div class="completa-text-game js-hidden"><p>a) El dominio de esta función es Dom\((f)\)=\(\Bigg[\)@@0@@,@@6@@\(\Bigg]\) y su recorrido Im\((f)\)=\(\Bigg[\)@@0@@,\(\dfrac{17}{4}\)\(\Bigg]\).</p>
+<p>b) La gráfica pasa por los puntos \(\Big(\)@@0@@,\(0\) \(\Big)\),  \(\Big(\)\(2\),@@2@@\(\Big)\),  \(\Big(\)\(5\),@@4@@\(\Big)\) y  \(\Big(\)\(6\),@@2@@\(\Big)\).</p>
+<p>c) El primer trozo de la gráfica es \(y=2x\) para \(x \in \) \(\Bigg[\)@@0@@,@@1@@\(\Bigg]\).</p>
+<p>d) El segundo trozo es \(y=\)@@2@@, para \(x \in\)  \(\Bigg[\)@@1@@,@@3@@\(\Bigg]\)</p>
+<p>e) El tercer trozo es \(y=-x^2+9x-\)@@16@@, para \(x \in \)  \(\Bigg[\)@@3@@, @@6@@\(\Bigg]\)</p></div><div class="cmpt-bns js-hidden">Su navegador no es compatible con esta herramienta.</div></div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/3-funciones-racionales.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/5-funciones-valor-absoluto-y-raiz.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter" class="siteFooter-empty"><div id="siteFooterContent"></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>
